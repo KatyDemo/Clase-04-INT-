@@ -15,6 +15,7 @@ salida: artefactos index.html .xlsx
 * Salida de Claude:
   * Archivo Excel .xlsx con Indicadores
   * Archivo Index.html para Netlify
+  * [[Claude](https://claude.ai/share/251965a6-4157-4d05-9e71-5f3bbe0bc136)]
 ---
 
 Adjunto Link [[INDICADORES](https://admirable-starship-11e9c8.netlify.app/)]
